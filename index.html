@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Creamy Bliss — Handcrafted artisanal ice cream, crisp waffle cones, layered sundaes, frozen pops, and The Bliss Treat bundle. Life tastes sweeter here.">
+  <title>Creamy Bliss — Artisanal Ice Cream · Life tastes sweeter here.</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="sr-only" href="#main-content">Skip to main content</a>
+
+  <!-- Dynamic Flavor Atmosphere Layer -->
+  <div class="ambient-atmosphere" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--primary"></div>
+    <div class="ambient-orb ambient-orb--secondary"></div>
+    <div class="ambient-orb ambient-orb--champagne"></div>
+  </div>
+
+  <!-- 1. Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header__inner">
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <span class="menu-toggle__lines" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+
+      <a href="#home" class="header__brand" aria-label="Creamy Bliss Home">
+        <span>Creamy Bliss</span>
+        <span class="header__brand-dot" aria-hidden="true"></span>
+      </a>
+
+      <nav class="header__nav" aria-label="Primary Navigation">
+        <a href="#home" class="header__link">Home</a>
+        <a href="#classic-scoops" class="header__link">Our Flavors</a>
+        <a href="#our-story" class="header__link">Our Story</a>
+        <a href="#the-bliss-treat" class="header__link">The Bliss Treat</a>
+      </nav>
+
+      <div class="header__actions">
+        <button
+          type="button"
+          class="cart-trigger"
+          id="cart-trigger"
+          aria-label="Open shopping bag"
+          aria-expanded="false"
+          aria-controls="cart-drawer"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 6h15l-1.5 9h-12z"></path>
+            <path d="M6 6l-1-3H2"></path>
+            <circle cx="9.5" cy="20" r="1.25"></circle>
+            <circle cx="17.5" cy="20" r="1.25"></circle>
+          </svg>
+          <span class="cart-count is-empty" id="cart-count" aria-live="polite">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-backdrop" id="mobile-backdrop" aria-hidden="true"></div>
+  <aside
+    class="mobile-menu"
+    id="mobile-menu"
+    aria-label="Mobile Navigation"
+    aria-hidden="true"
+  >
+    <div>
+      <div class="mobile-menu__top">
+        <span class="mobile-menu__brand">Creamy Bliss</span>
+        <button type="button" class="icon-close" id="mobile-close" aria-label="Close navigation menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <nav class="mobile-menu__nav" aria-label="Mobile Links">
+        <a href="#home" class="mobile-menu__link">Home</a>
+        <a href="#classic-scoops" class="mobile-menu__link">Our Flavors</a>
+        <a href="#our-story" class="mobile-menu__link">Our Story</a>
+        <a href="#the-bliss-treat" class="mobile-menu__link">The Bliss Treat</a>
+        <a href="#newsletter" class="mobile-menu__link">Newsletter</a>
+      </nav>
+    </div>
+    <div class="mobile-menu__footer">
+      <p><em>Life tastes sweeter here.</em></p>
+      <p>Small-batch artisanal ice cream crafted daily.</p>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- 2. Cinematic Hero Section — Video 1 (Vanilla, Strawberry & Chocolate Scoops) -->
+    <section
+      class="hero"
+      id="home"
+      aria-label="Creamy Bliss Hero"
+      data-ambient="rgba(199, 139, 114, 0.18)"
+      data-ambient-secondary="rgba(183, 155, 108, 0.15)"
+    >
+      <div class="hero__media" id="hero-media">
+        <video
+          class="hero__video"
+          id="hero-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+        >
+          <source src="videos/hero_video.mp4" type="video/mp4">
+        </video>
+        <button type="button" class="video-play-btn" data-play-target="hero-video" hidden>
+          &#9654; Play Video
+        </button>
+      </div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow">Creamy Bliss</p>
+        <h1 class="hero__title">Life tastes <em>sweeter</em> here.</h1>
+        <p class="hero__subtitle">
+          Velvety Madagascar vanilla bean, sun-ripened strawberry, and rich dark cocoa—handcrafted in small batches to brighten every moment.
+        </p>
+        <div class="hero__actions">
+          <a href="#classic-scoops" class="btn btn--light" data-magnetic>Explore Our Flavors</a>
+          <a href="#the-bliss-treat" class="btn btn--outline-light" data-magnetic>The Bliss Treat</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Scoop Transition Interlude — Video 2 (Strawberry & Pistachio Scooping) -->
+    <section
+      class="scoop-transition section--warm-veil"
+      id="scoop-transition"
+      aria-label="Artisanal Scooping"
+      data-ambient="rgba(216, 164, 167, 0.22)"
+      data-ambient-secondary="rgba(166, 181, 138, 0.18)"
+    >
+      <div class="container">
+        <div class="scoop-transition__editorial reveal-up">
+          <div class="scoop-transition__frame">
+            <video
+              class="scoop-transition__video"
+              id="transition-video"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="auto"
+            >
+              <source src="videos/scoop_transition.mp4" type="video/mp4">
+            </video>
+            <button type="button" class="video-play-btn" data-play-target="transition-video" hidden>
+              &#9654; Play Video
+            </button>
+            <div class="scoop-transition__scrim" aria-hidden="true"></div>
+            <span class="scoop-transition__badge">Strawberry &amp; Crushed Pistachio</span>
+          </div>
+
+          <div class="scoop-transition__copy">
+            <span class="section-label">Small-Batch Craft</span>
+            <h2 class="scoop-transition__phrase">Silky fruit, toasted crunch.</h2>
+            <p class="scoop-transition__text">
+              Every batch is sculpted gently by hand—delicate strawberry cream swirled with fragrant crushed pistachio for a bright, velvet finish.
+            </p>
+            <a href="#classic-scoops" class="btn btn--outline" data-magnetic>Discover All Flavors</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <span class="section-divider__line"></span>
+      <span class="section-divider__gem"></span>
+      <span class="section-divider__line"></span>
+    </div>
+
+    <!-- 4. Classic Scoops -->
+    <section
+      class="section section--warm-veil"
+      id="classic-scoops"
+      aria-labelledby="classic-scoops-title"
+      data-ambient="rgba(216, 164, 167, 0.20)"
+      data-ambient-secondary="rgba(223, 154, 66, 0.15)"
+    >
+      <div class="container">
+        <header class="section-header reveal-up">
+          <div class="section-header__lead">
+            <span class="section-label">Collection 01</span>
+            <h2 class="section-title" id="classic-scoops-title">Classic <em>Scoops</em></h2>
+            <p class="section-subtitle">Pure cream, sun-ripened fruit, and slow-roasted cocoa served at peak silkiness.</p>
+          </div>
+          <span class="section-header__meta">7 Artisanal Flavors · Tap card for quick view</span>
+        </header>
+        <div class="scoops-grid" id="classic-scoops-grid"></div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <span class="section-divider__line"></span>
+      <span class="section-divider__gem"></span>
+      <span class="section-divider__line"></span>
+    </div>
+
+    <!-- 5. Waffle Cones -->
+    <section
+      class="section section--beige-veil"
+      id="waffle-cones"
+      aria-labelledby="waffle-cones-title"
+      data-ambient="rgba(166, 181, 138, 0.22)"
+      data-ambient-secondary="rgba(183, 155, 108, 0.18)"
+    >
+      <div class="container">
+        <header class="section-header reveal-up">
+          <div class="section-header__lead">
+            <span class="section-label">Collection 02</span>
+            <h2 class="section-title" id="waffle-cones-title">Waffle <em>Cones</em></h2>
+            <p class="section-subtitle">Golden, crisp hand-rolled pastry crowned with your favorite chilled scoop.</p>
+          </div>
+          <span class="section-header__meta">Rolled Warm Daily</span>
+        </header>
+
+        <div class="cones-showcase">
+          <div id="cone-featured-slot" class="reveal-left"></div>
+
+          <div class="cones-carousel-wrap reveal-right">
+            <div class="cones-carousel__toolbar">
+              <p class="cones-carousel__hint">Swipe or step through our crispy waffle cone creations</p>
+              <div class="carousel-controls">
+                <button
+                  type="button"
+                  class="carousel-btn"
+                  id="cones-prev"
+                  aria-label="Previous waffle cones"
+                >
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M15 18l-6-6 6-6"></path>
+                  </svg>
+                </button>
+                <button
+                  type="button"
+                  class="carousel-btn"
+                  id="cones-next"
+                  aria-label="Next waffle cones"
+                >
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 18l6-6-6-6"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="cones-track" id="cones-carousel-track" tabindex="0" aria-label="Waffle cones carousel"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <span class="section-divider__line"></span>
+      <span class="section-divider__gem"></span>
+      <span class="section-divider__line"></span>
+    </div>
+
+    <!-- 6. Signature Sundaes -->
+    <section
+      class="section section--warm-veil"
+      id="signature-sundaes"
+      aria-labelledby="signature-sundaes-title"
+      data-ambient="rgba(101, 67, 50, 0.17)"
+      data-ambient-secondary="rgba(223, 154, 66, 0.16)"
+    >
+      <div class="container">
+        <header class="section-header reveal-up">
+          <div class="section-header__lead">
+            <span class="section-label">Collection 03</span>
+            <h2 class="section-title" id="signature-sundaes-title">Signature <em>Sundaes</em></h2>
+            <p class="section-subtitle">Generous layers of ice cream, velvet coulis, and rich cocoa indulgence.</p>
+          </div>
+          <span class="section-header__meta">3 Layered Creations</span>
+        </header>
+        <div class="sundaes-layout" id="sundaes-layout"></div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <span class="section-divider__line"></span>
+      <span class="section-divider__gem"></span>
+      <span class="section-divider__line"></span>
+    </div>
+
+    <!-- 7. Ice Cream Sandwiches -->
+    <section
+      class="section section--beige-veil"
+      id="ice-cream-sandwiches"
+      aria-labelledby="sandwiches-title"
+      data-ambient="rgba(183, 155, 108, 0.20)"
+      data-ambient-secondary="rgba(216, 164, 167, 0.16)"
+    >
+      <div class="container">
+        <header class="section-header reveal-up">
+          <div class="section-header__lead">
+            <span class="section-label">Collection 04</span>
+            <h2 class="section-title" id="sandwiches-title">Ice Cream <em>Sandwiches</em></h2>
+            <p class="section-subtitle">Two tender baked biscuits embracing a generous heart of velvety cream.</p>
+          </div>
+          <span class="section-header__meta">Soft-Baked Biscuits</span>
+        </header>
+        <div class="sandwiches-list" id="sandwiches-list"></div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <span class="section-divider__line"></span>
+      <span class="section-divider__gem"></span>
+      <span class="section-divider__line"></span>
+    </div>
+
+    <!-- 8. Frozen Pops -->
+    <section
+      class="section section--warm-veil"
+      id="frozen-pops"
+      aria-labelledby="frozen-pops-title"
+      data-ambient="rgba(216, 164, 167, 0.20)"
+      data-ambient-secondary="rgba(183, 155, 108, 0.15)"
+    >
+      <div class="container">
+        <header class="section-header reveal-up">
+          <div class="section-header__lead">
+            <span class="section-label">Collection 05</span>
+            <h2 class="section-title" id="frozen-pops-title">Frozen <em>Pops</em></h2>
+            <p class="section-subtitle">Effortless handheld treats glazed for crisp contrast and creamy centers.</p>
+          </div>
+          <span class="section-header__meta">3 Handcrafted Bars</span>
+        </header>
+        <div class="pops-asymmetric" id="pops-asymmetric"></div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <span class="section-divider__line"></span>
+      <span class="section-divider__gem"></span>
+      <span class="section-divider__line"></span>
+    </div>
+
+    <!-- 9. Take Home Tubs -->
+    <section
+      class="section section--beige-veil"
+      id="take-home-tubs"
+      aria-labelledby="tubs-title"
+      data-ambient="rgba(154, 109, 136, 0.18)"
+      data-ambient-secondary="rgba(223, 154, 66, 0.16)"
+    >
+      <div class="container">
+        <div class="tubs-split">
+          <div class="tubs-split__editorial reveal-left">
+            <span class="section-label">Collection 06</span>
+            <h2 class="section-title" id="tubs-title">A Little Bliss to <em>Take Home</em></h2>
+            <p class="section-subtitle">Your favorite parlor flavors packed fresh to share around your own table.</p>
+
+            <ul class="tubs-highlights">
+              <li class="tubs-highlight">
+                <span class="tubs-highlight__mark" aria-hidden="true"></span>
+                <span>Insulated signature tubs crafted to preserve silky texture from our parlor to your table.</span>
+              </li>
+              <li class="tubs-highlight">
+                <span class="tubs-highlight__mark" aria-hidden="true"></span>
+                <span>Generous shareable portions made for unhurried evenings and celebrations.</span>
+              </li>
+              <li class="tubs-highlight">
+                <span class="tubs-highlight__mark" aria-hidden="true"></span>
+                <span>Real fruit compotes, roasted cacao, and pure cream in every spoonful.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="tubs-grid" id="tubs-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <span class="section-divider__line"></span>
+      <span class="section-divider__gem"></span>
+      <span class="section-divider__line"></span>
+    </div>
+
+    <!-- 10. Brownie & Ice Cream -->
+    <section
+      class="section section--warm-veil"
+      id="brownie-ice-cream"
+      aria-labelledby="brownie-title"
+      data-ambient="rgba(101, 67, 50, 0.21)"
+      data-ambient-secondary="rgba(183, 155, 108, 0.16)"
+    >
+      <div class="container">
+        <header class="section-header reveal-up">
+          <div class="section-header__lead">
+            <span class="section-label">Collection 07</span>
+            <h2 class="section-title" id="brownie-title">Brownie &amp; <em>Ice Cream</em></h2>
+            <p class="section-subtitle">Warm fudgy cocoa paired with cool, slow-melting cream.</p>
+          </div>
+          <span class="section-header__meta">4 Warm-Cold Pairings</span>
+        </header>
+        <div class="brownie-layout" id="brownie-layout"></div>
+      </div>
+    </section>
+
+    <!-- 11. Our Story -->
+    <section
+      class="section section--beige-veil"
+      id="our-story"
+      aria-labelledby="our-story-title"
+      data-ambient="rgba(214, 194, 163, 0.24)"
+      data-ambient-secondary="rgba(199, 139, 114, 0.16)"
+    >
+      <div class="container">
+        <div class="story-split">
+          <div class="story-collage reveal-left">
+            <div class="story-tile story-tile--tall">
+              <img
+                src="images/ScoopVanilla.png"
+                alt="Handcrafted Madagascar vanilla bean ice cream scoop"
+                loading="lazy"
+              >
+            </div>
+            <div class="story-tile story-tile--offset">
+              <img
+                src="images/ScoopPeach.png"
+                alt="Silky orchard peach ice cream scoop"
+                loading="lazy"
+              >
+            </div>
+          </div>
+
+          <div class="story-content reveal-right">
+            <span class="section-label">Our Story</span>
+            <h2 class="section-title" id="our-story-title">Made with Love. <em>Served with Bliss.</em></h2>
+            <p class="section-subtitle">
+              At Creamy Bliss, we believe the sweetest moments are often the simplest. Inspired by beautiful ingredients and crafted with care, every scoop brings together smooth textures, delightful flavors, and little moments worth savoring.
+            </p>
+
+            <div class="story-pillars">
+              <div class="story-pillar">
+                <h3 class="story-pillar__title">Pure Cream</h3>
+                <p class="story-pillar__desc">Pasture-raised dairy churned slowly for velvet texture.</p>
+              </div>
+              <div class="story-pillar">
+                <h3 class="story-pillar__title">Real Fruit</h3>
+                <p class="story-pillar__desc">Orchard peaches, sunlit mangoes, and bright berries.</p>
+              </div>
+              <div class="story-pillar">
+                <h3 class="story-pillar__title">Daily Craft</h3>
+                <p class="story-pillar__desc">Crisp cones rolled and small batches finished each morning.</p>
+              </div>
+            </div>
+
+            <blockquote class="story-quote">
+              Slow-churned cream, sun-ripened fruit, and the quiet pleasure of savoring something real.
+            </blockquote>
+
+            <button
+              type="button"
+              class="btn btn--primary"
+              id="story-cta"
+              aria-expanded="false"
+              aria-controls="story-expanded"
+              data-magnetic
+            >
+              Read Craft Notes
+            </button>
+
+            <div class="story-expanded" id="story-expanded">
+              <p>
+                From our earliest small-batch churns, our kitchen has followed one simple rule: let honest ingredients speak softly and richly. We steep whole vanilla beans, roast hazelnuts until deeply fragrant, and fold fresh berries into velvety cream at the peak of the season.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. Featured Flavor Video — Video 3 (Warm Chocolate Pour) -->
+    <section
+      class="section section--warm-veil"
+      id="featured-flavor"
+      aria-labelledby="featured-flavor-title"
+      data-ambient="rgba(101, 67, 50, 0.22)"
+      data-ambient-secondary="rgba(183, 155, 108, 0.18)"
+    >
+      <div class="container">
+        <div class="featured-campaign reveal-up">
+          <div class="featured-campaign__media" id="featured-media">
+            <video
+              class="featured-campaign__video"
+              id="featured-flavor-video"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="auto"
+            >
+              <source src="videos/featured_flavor.mp4" type="video/mp4">
+            </video>
+            <button type="button" class="video-play-btn" data-play-target="featured-flavor-video" hidden>
+              &#9654; Play Video
+            </button>
+          </div>
+
+          <div class="featured-campaign__content">
+            <span class="featured-campaign__pill">Featured Chocolate Creation</span>
+            <h2 class="featured-campaign__title" id="featured-flavor-title">A Moment of Pure Chocolate Bliss</h2>
+            <p class="featured-campaign__desc">
+              Warm, glossy dark chocolate poured slowly over cold, silky cream—experience the layered richness of our signature Chocolate Sundae.
+            </p>
+            <div class="featured-campaign__notes">
+              <span class="featured-campaign__note">Warm Dark Chocolate Pour</span>
+              <span class="featured-campaign__note">Velvety Cream Contrast</span>
+              <span class="featured-campaign__note">Chocolate Sundae · Signature</span>
+            </div>
+            <div class="featured-campaign__buy">
+              <span class="featured-campaign__price">$6.50</span>
+              <button type="button" class="btn btn--primary" id="featured-add-btn" data-magnetic>
+                Add Chocolate Sundae
+              </button>
+              <button type="button" class="btn btn--outline" id="featured-quickview-btn">
+                Inspect Details
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. THE BLISS TREAT — Promotional Offer -->
+    <section
+      class="section section--beige-veil"
+      id="the-bliss-treat"
+      aria-labelledby="bliss-title"
+      data-ambient="rgba(183, 155, 108, 0.24)"
+      data-ambient-secondary="rgba(199, 139, 114, 0.18)"
+    >
+      <div class="container">
+        <header class="section-header section-header--center reveal-up">
+          <span class="section-label">The Bliss Treat · Signature Offer</span>
+          <h2 class="section-title" id="bliss-title">Three Treats. <em>One Sweet Surprise.</em></h2>
+          <p class="section-subtitle">
+            Pick three favorites from our collection and enjoy a little extra bliss on us.
+          </p>
+        </header>
+
+        <div class="bliss-rules-bar reveal-up">
+          <div class="bliss-rule">
+            <span class="bliss-rule__step">1</span>
+            <span>Choose <strong>3 distinct treats</strong> from any Creamy Bliss category at regular menu prices.</span>
+          </div>
+          <div class="bliss-rule">
+            <span class="bliss-rule__step">2</span>
+            <span>Once 3 treats are picked, unlock <strong>3 complimentary gift choices</strong> from other categories.</span>
+          </div>
+          <div class="bliss-rule">
+            <span class="bliss-rule__step">3</span>
+            <span>Your chosen gift is added at <strong>$0.00 (FREE)</strong> inside one curated bundle.</span>
+          </div>
+        </div>
+
+        <div class="bliss-workspace">
+          <div class="reveal-left">
+            <div class="bliss-filters" id="bliss-filters" role="tablist" aria-label="Filter eligible treats by category"></div>
+            <div class="bliss-catalog" id="bliss-catalog" aria-label="Eligible products for The Bliss Treat"></div>
+          </div>
+
+          <aside class="bliss-tray reveal-right" id="bliss-tray" aria-label="Your Bliss Treat bundle summary">
+            <div class="bliss-tray__header">
+              <h3 class="bliss-tray__title">Your Bliss Treat</h3>
+              <span class="bliss-counter" id="bliss-counter" aria-live="polite">0 / 3 Selected</span>
+            </div>
+
+            <div class="bliss-slots" id="bliss-slots"></div>
+            <p class="bliss-status-line" id="bliss-status-line">
+              Select 3 distinct treats to unlock your complimentary surprise gift.
+            </p>
+
+            <div class="bliss-gift-stage" id="bliss-gift-stage">
+              <div class="bliss-gift-box__intro">
+                <span class="bliss-gift-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="8" width="18" height="4" rx="1"></rect>
+                    <path d="M12 8v13"></path>
+                    <path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"></path>
+                    <path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"></path>
+                  </svg>
+                </span>
+                <div>
+                  <h4 class="bliss-gift-heading" id="bliss-gift-heading">Complimentary Gift</h4>
+                  <p class="bliss-gift-sub" id="bliss-gift-sub">
+                    Complete your 3 selections above to reveal 3 free gift options from another category.
+                  </p>
+                </div>
+              </div>
+              <div class="bliss-gift-grid" id="bliss-gift-grid" hidden></div>
+            </div>
+
+            <div class="bliss-tray__footer">
+              <div>
+                <span class="bliss-total__label">Bundle Total (Gift Free)</span>
+                <span class="bliss-total__value" id="bliss-total">$0.00</span>
+              </div>
+              <button type="button" class="btn btn--primary" id="bliss-add-btn" disabled data-magnetic>
+                Add Bundle to Bag
+              </button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14. Newsletter -->
+    <section
+      class="section section--warm-veil"
+      id="newsletter"
+      aria-labelledby="newsletter-title"
+      data-ambient="rgba(199, 139, 114, 0.16)"
+      data-ambient-secondary="rgba(183, 155, 108, 0.15)"
+    >
+      <div class="container container--narrow">
+        <div class="newsletter-box reveal-up">
+          <span class="section-label">Stay Inspired</span>
+          <h2 class="section-title" id="newsletter-title">A Little Sweetness in Your Inbox</h2>
+          <p class="section-subtitle">
+            Get inspired by new seasonal flavors, warm waffle mornings, and exclusive parlor treats.
+          </p>
+
+          <form class="newsletter-form" id="newsletter-form" novalidate>
+            <div class="newsletter-form__group">
+              <label class="sr-only" for="newsletter-email">Email address</label>
+              <input
+                type="email"
+                id="newsletter-email"
+                class="newsletter-form__input"
+                placeholder="Enter your email address"
+                autocomplete="email"
+                required
+              >
+              <button type="submit" class="btn btn--primary">Subscribe</button>
+            </div>
+            <p class="newsletter-form__feedback" id="newsletter-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 15. Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer__brand">Creamy Bliss</p>
+          <p class="footer__tagline">Life tastes sweeter here.</p>
+          <p class="footer__desc">
+            Handcrafted artisanal ice cream, crisp waffle cones, and indulgent desserts made to brighten everyday moments.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer__heading">Explore</h3>
+          <ul class="footer__links">
+            <li><a href="#classic-scoops">Our Flavors</a></li>
+            <li><a href="#our-story">Our Story</a></li>
+            <li><a href="#the-bliss-treat">The Bliss Treat</a></li>
+            <li><a href="#featured-flavor">Featured Chocolate Pour</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer__heading">Collections</h3>
+          <ul class="footer__links">
+            <li><a href="#waffle-cones">Waffle Cones</a></li>
+            <li><a href="#signature-sundaes">Signature Sundaes</a></li>
+            <li><a href="#take-home-tubs">Take Home Tubs</a></li>
+            <li><a href="#brownie-ice-cream">Brownie &amp; Ice Cream</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer__heading">Tasting Parlor</h3>
+          <ul class="footer__links">
+            <li><span>Contact inquiry placeholder</span></li>
+            <li><span>Artisanal Tasting Parlor · Small-Batch Kitchen</span></li>
+            <li><span>Daily · 11:00 AM – 10:30 PM</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 Creamy Bliss. All rights reserved.</p>
+        <p class="footer__signature">Designed &amp; Developed by Amira Alsilowi · 2026</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal-backdrop" id="quickview-backdrop" aria-hidden="true"></div>
+  <div
+    class="quickview-modal"
+    id="quickview-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="quickview-title"
+    aria-hidden="true"
+  >
+    <div class="quickview-dialog" id="quickview-dialog">
+      <button type="button" class="icon-close quickview__close" id="quickview-close" aria-label="Close product quick view">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+
+      <div class="quickview__media">
+        <img src="images/ScoopVanilla.png" alt="" class="quickview__img" id="quickview-img">
+      </div>
+
+      <div class="quickview__body">
+        <span class="quickview__category" id="quickview-category">Classic Scoops</span>
+        <h2 class="quickview__title" id="quickview-title">Product Name</h2>
+        <span class="quickview__price" id="quickview-price">$4.75</span>
+        <p class="quickview__desc" id="quickview-desc"></p>
+        <p class="quickview__note" id="quickview-note">Small-batch artisanal recipe crafted daily.</p>
+
+        <div class="quickview__controls">
+          <div class="quickview__qty" aria-label="Select quantity">
+            <button type="button" id="quickview-qty-dec" aria-label="Decrease quantity">&minus;</button>
+            <span id="quickview-qty-val">1</span>
+            <button type="button" id="quickview-qty-inc" aria-label="Increase quantity">+</button>
+          </div>
+
+          <button type="button" class="btn btn--primary" id="quickview-add-btn" data-magnetic>
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shopping Cart Drawer -->
+  <div class="cart-overlay" id="cart-overlay" aria-hidden="true"></div>
+  <aside
+    class="cart-drawer"
+    id="cart-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cart-drawer-title"
+    aria-hidden="true"
+  >
+    <div class="cart-drawer__header">
+      <h2 class="cart-drawer__title" id="cart-drawer-title">Your Bag</h2>
+      <button type="button" class="icon-close" id="cart-close" aria-label="Close shopping bag">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div class="cart-drawer__body" id="cart-body">
+      <div class="cart-empty" id="cart-empty">
+        <p class="cart-empty__title">Your bag is waiting for something sweet.</p>
+        <p>Explore our handcrafted treats or build The Bliss Treat bundle for a complimentary gift.</p>
+        <a href="#classic-scoops" class="btn btn--outline btn--sm" id="cart-browse-btn">Explore Flavors</a>
+      </div>
+      <ul class="cart-items" id="cart-items"></ul>
+    </div>
+
+    <div class="cart-drawer__footer" id="cart-drawer-footer">
+      <div class="cart-summary-row">
+        <span>Subtotal</span>
+        <span id="cart-subtotal">$0.00</span>
+      </div>
+      <div class="cart-summary-row cart-summary-row--total">
+        <span>Total</span>
+        <span id="cart-total">$0.00</span>
+      </div>
+      <div class="cart-drawer__actions">
+        <button type="button" class="btn btn--primary" id="cart-continue-btn">
+          Continue Exploring
+        </button>
+        <button type="button" class="btn btn--outline btn--sm" id="cart-clear-btn">
+          Clear
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span class="toast__dot" aria-hidden="true"></span>
+    <span id="toast-message">Added to bag</span>
+    <button type="button" class="toast__action" id="toast-view-bag">View Bag</button>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
