@@ -1,251 +1,112 @@
-<div align="center">🍦 CREAMY BLISS
+<div align="center">🍦 Creamy Bliss
 
-Life Tastes Sweeter Here.
+Life tastes sweeter here.
 
-An Artisanal Ice Cream E-Commerce Experience
+An artisanal ice cream e-commerce experience
 
-A Sweet Experience, One Scoop at a Time.
+""HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)" (https://developer.mozilla.org/en-US/docs/Web/HTML)
+""CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)" (https://developer.mozilla.org/en-US/docs/Web/CSS)
+""JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)" (https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+""Responsive" (https://img.shields.io/badge/Responsive-Design-C18A65?style=for-the-badge)" (#)
+""GitHub" (https://img.shields.io/badge/GitHub-Repository-493126?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/amiraalsilwi/Creamy-Bliss)
 
-"HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-"CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-"Responsive" (https://img.shields.io/badge/Responsive-Design-8B6A50?style=for-the-badge)
-"Vanilla JS" (https://img.shields.io/badge/Vanilla-JavaScript-F0DB4F?style=for-the-badge&logo=javascript&logoColor=black)
+<br/>✨ "Explore the Live Website" (https://amiraalsilwi.github.io/Creamy-Bliss/)
 
 </div>---
 
-📖 About The Project
+🤎 About the Project
 
-Creamy Bliss is a modern artisanal ice cream storefront designed to transform the traditional ice cream shopping experience into an elegant and interactive digital journey.
+Creamy Bliss is a modern artisanal ice cream storefront designed to turn a simple shopping experience into a delightful visual journey.
 
-Built with HTML5, CSS3, and Vanilla JavaScript, the website combines a sophisticated editorial visual identity with dynamic product interactions, cinematic video storytelling, and a personalized shopping experience.
+Built with HTML5, CSS3, and Vanilla JavaScript, the website combines elegant editorial styling, interactive product experiences, smooth animations, and a responsive layout.
 
-Inspired by handcrafted desserts, premium ingredients, and the simple pleasure of discovering new flavors, Creamy Bliss presents a curated collection of ice cream and dessert creations through a warm and immersive interface.
-
-The project follows a Creamy Editorial Luxury art direction, focusing on visual storytelling, refined product presentation, and engaging user interactions.
+Every detail is designed to reflect the joy of discovering a new favorite flavor.
 
 🍨 Product Collections
 
-The Creamy Bliss catalog contains 31 products across 7 collections, featuring 8 primary flavor themes.
+The store features 31 products organized into seven collections:
 
-1. Classic Scoops — 7 Products
+Collection| Products
+Classic Scoops| 7 varieties
+Waffle Cones| 7 varieties
+Signature Sundaes| 3 varieties
+Ice Cream Sandwiches| 3 varieties
+Frozen Pops| 3 varieties
+Take Home Tubs| 4 varieties
+Brownie & Ice Cream| 4 varieties
 
-A collection of traditional ice cream scoops featuring rich, smooth, and fruit-inspired flavors.
+🍓 Flavor Collection
 
-Product| Description
-Hazelnut Scoop| Slow-roasted Piedmont hazelnuts folded into velvety sweet cream.
-Peach Scoop| Sun-ripened orchard peaches with a delicate honeyed finish.
-Berry Scoop| Wild blackberries and blueberries swirled into fresh dairy cream.
-Strawberry Scoop| Fresh strawberry notes, silky cream, and a bright summer finish.
-Mango Scoop| Golden Alphonso mango blended for tropical richness.
-Vanilla Scoop| Fragrant Madagascar vanilla bean steeped in rich cream.
-Chocolate Scoop| Deep single-origin dark cocoa with a rich, lingering finish.
-
-2. Waffle Cones — 7 Products
-
-Creamy ice cream flavors paired with crisp, golden waffle cones.
-
-- Hazelnut Cone — Roasted hazelnut cream in a crisp waffle cone.
-- Pistachio Cone — Toasted green pistachio cream with golden wafer crunch.
-- Berry Cone — Forest berry ice cream with caramelized pastry crunch.
-- Strawberry Cone — Sweet strawberry cream with a freshly baked vanilla waffle.
-- Mango Cone — Golden mango ice cream over toasted waffle pastry.
-- Vanilla Cone — Madagascar vanilla bean cream with caramelized waffle crispness.
-- Chocolate Cone — Dark chocolate ice cream in a rich golden cone.
-
-3. Signature Sundaes — 3 Products
-
-Layered dessert creations designed for a more indulgent experience.
-
-- Chocolate Sundae — Silky cream with warm dark chocolate sauce, fudge ribbons, and cocoa crunch.
-- Mango Sundae — Mango ice cream layered with mango coulis and whipped cream.
-- Strawberry Sundae — Fresh berry compote, strawberry cream, and Chantilly swirls.
-
-4. Ice Cream Sandwiches — 3 Products
-
-A delicious contrast between creamy ice cream centers and baked layers.
-
-- Strawberry Sandwich — Strawberry cream between tender bakery biscuits.
-- Hazelnut Sandwich — Roasted hazelnut ice cream between golden wafers.
-- Chocolate Sandwich — Dark chocolate ice cream layered between cocoa cookies.
-
-5. Frozen Pops — 3 Products
-
-Handheld frozen treats with creamy centers and distinctive coatings.
-
-- Hazelnut Pop — Roasted hazelnut cream finished with a smooth praline glaze.
-- Strawberry Pop — Refreshing strawberry cream crafted with berry puree.
-- Chocolate Pop — Silky cocoa gelato covered with a crisp dark chocolate shell.
-
-6. Take Home Tubs — 4 Products
-
-Shareable ice cream tubs designed for enjoying favorite flavors at home.
-
-- Berry Tub — Dark woodland berries and sweet cream.
-- Mango Tub — Rich, sun-drenched mango ice cream.
-- Strawberry Tub — Strawberry cream with a fresh fruit swirl.
-- Chocolate Tub — Deep dark cocoa ice cream for chocolate lovers.
-
-7. Brownie & Ice Cream — 4 Products
-
-Warm, fudgy brownies paired with cool, slow-melting ice cream.
-
-- Chocolate Brownie — Warm chocolate brownie with chocolate ice cream.
-- Strawberry Brownie — Cocoa brownie with fragrant strawberry cream.
-- Hazelnut Brownie — Warm brownie paired with roasted hazelnut ice cream.
-- Vanilla Brownie — Classic fudge brownie with Madagascar vanilla bean.
-
----
-
- Flavor Collection
-
-The product catalog is built around eight primary flavor themes. Each flavor has its own visual identity and color treatment.
-
-Flavor| Flavor Character| Visual Accent
-🍓 Strawberry| Fresh, fruity, and bright| Soft Strawberry Pink
-🫐 Berry| Deep woodland berry richness| Muted Berry Purple
-🥭 Mango| Tropical and golden sweetness| Warm Mango Gold
-🍑 Peach| Delicate orchard fruit notes| Soft Peach
-🌿 Pistachio| Toasted and gently nutty| Natural Pistachio Green
-🍦 Vanilla| Smooth, creamy, and timeless| Warm Vanilla Beige
-🍫 Chocolate| Rich dark cocoa| Deep Chocolate Brown
-🌰 Hazelnut| Roasted praline warmth| Golden Hazelnut
-
-The flavor themes are implemented through a centralized JavaScript color palette, allowing product cards and ambient visual effects to respond to each product's flavor identity.
+Strawberry · Berry · Mango · Peach · Pistachio · Vanilla · Chocolate · Hazelnut
 
 ✨ Key Features
 
-1. Unified Advertising Product Cards
+🛍️ Interactive Shopping Experience
 
-A distinctive product-card system that combines product presentation with interactive visual effects.
+- Product cards with flavor-reactive ambient lighting.
+- Smooth surface sheen effects and pointer-driven tilt and parallax.
+- Product quick-view modal with enlarged images and tasting notes.
+- Interactive quantity controls and Add to Cart functionality.
 
-- Seamless tinted gradient surfaces.
-- Flavor-reactive ambient lighting.
-- Surface sheen sweep effects.
-- Pointer-driven tilt and parallax interactions.
-- Integrated product photography.
-- Dynamic flavor labels and product ratings.
-- Interactive Details and Reviews tabs.
-- Quantity selectors and Add to Cart controls.
+🍦 The Bliss Treat
 
-2. Product Quick-View Modal
+A special promotional experience that rewards customers for selecting three different treats.
 
-An interactive modal that allows users to inspect products without leaving the catalog.
+- Choose three different products across the collections.
+- Unlock three complimentary treats from other categories.
+- Free rewards are displayed with a "$0.00" price.
 
-- Enlarged product imagery.
-- Dynamic product names and categories.
-- Detailed product descriptions.
-- Tasting notes and product information.
-- Quantity controls.
-- Direct Add to Cart interaction.
+🛒 Persistent Shopping Bag
 
-3. Cinematic Video Storytelling
+- Slide-over shopping bag interface.
+- Add, remove, and update product quantities.
+- Shopping bag data preserved using "localStorage".
+- Live subtotal calculation and bundle breakdowns.
 
-Three video assets create a visual narrative throughout the storefront.
+🎬 Visual Storytelling
 
-Video Asset| Visual Content| Purpose
-"hero_video.mp4"| Vanilla, strawberry, and chocolate scoops| Main hero visual experience
-"scoop_transition.mp4"| Strawberry and crushed pistachio scooping| Visual transition and product storytelling
-"featured_flavor.mp4"| Warm dark chocolate poured over silky cream| Featured Chocolate Sundae campaign
+The experience includes three dedicated video assets:
 
-The videos contribute to the immersive atmosphere and reinforce the premium dessert identity.
+Video| Experience
+"hero_video.mp4"| A visual introduction featuring vanilla, strawberry, and chocolate scoops
+"scoop_transition.mp4"| A close-up scooping sequence with strawberry and crushed pistachio
+"featured_flavor.mp4"| A rich chocolate-pouring scene
 
-4. The Bliss Treat — Signature Promotional Offer
+📱 Responsive & Accessible Design
 
-A custom bundle builder that introduces a personalized promotional shopping experience.
-
-How it works:
-
-1. Choose three distinct treats from any of the seven product categories.
-2. Unlock three complimentary gift options from other categories.
-3. Select one complimentary gift.
-4. Add the completed bundle to the shopping bag.
-
-The selected gift is added at $0.00 (FREE GIFT), while the three selected treats retain their regular menu prices.
-
-The bundle interface includes category filters, selection counters, gift options, and a live bundle total.
-
-5. Persistent Shopping Bag
-
-An interactive slide-over shopping drawer with dynamic cart management.
-
-- Add products to the shopping bag.
-- Increase or decrease item quantities.
-- Remove or clear cart items.
-- Calculate subtotals and totals dynamically.
-- Display bundle breakdowns.
-- Persist cart data using browser "localStorage".
-- Provide interactive confirmation notifications.
-
-The shopping bag retains its saved contents across page reloads in the same browser.
-
-6. Responsive Navigation & Interface
-
-- Desktop navigation.
-- Mobile navigation drawer.
-- Responsive layouts.
-- Interactive buttons and controls.
-- Smooth section navigation.
-- Accessible labels and interface states.
-
-7. Newsletter Interface
-
-A dedicated newsletter section featuring an email input and client-side form interaction.
-
-8. Interactive Visual Atmosphere
-
-- Flavor-reactive ambient lighting.
-- Smooth reveal animations.
-- Pointer-responsive visual effects.
-- Animated product presentation.
+- Responsive navigation and mobile menu.
+- Flavor-inspired visual themes.
 - Reduced-motion preference support.
-- Dynamic interface feedback.
+- Smooth interactive transitions.
 
----
+💌 Newsletter Section
+
+A dedicated newsletter interface designed to encourage visitors to stay connected with the brand.
 
 🎨 Design & Visual Identity
 
 Creative Direction: Creamy Editorial Luxury
 
-The visual identity combines the warmth of an artisanal dessert parlor with a refined editorial design approach.
+The visual identity combines:
 
-Color Palette
+- Warm cream and beige backgrounds.
+- Chocolate brown and caramel accents.
+- Flavor-inspired color variations.
+- Elegant typography using DM Serif Display and Manrope.
+- Editorial layouts and dessert-focused visual storytelling.
 
-- Cream and warm beige backgrounds.
-- Rich chocolate brown accents.
-- Soft peach and berry tones.
-- Pistachio green and mango gold.
-- Flavor-specific accent colors.
+💻 Technologies & Tools
 
-Typography
+Technology| Purpose
+HTML5| Semantic page structure
+CSS3| Styling, layouts, animations, and responsive design
+Vanilla JavaScript (ES6+)| Interactive functionality and shopping logic
+LocalStorage| Persistent shopping bag data
+Google Fonts| DM Serif Display and Manrope
+Git & GitHub| Version control and project hosting
+GitHub Pages| Live website deployment
 
-- DM Serif Display — Expressive editorial headings.
-- Manrope — Clean and readable interface typography.
-
-Design Elements
-
-- Elegant product compositions.
-- Soft ambient lighting effects.
-- Layered visual layouts.
-- Cinematic video sections.
-- Smooth transitions and micro-interactions.
-- Premium product-focused presentation.
-
-The design aims to balance visual richness, readability, and usability throughout the browsing experience.
-
-🧰 Technologies & Tools
-
-Technology| Implementation
-HTML5| Semantic website structure and content organization.
-CSS3| Layouts, responsive styling, animations, transitions, and visual effects.
-Vanilla JavaScript (ES6+)| Product catalog, dynamic rendering, cart logic, and interactive components.
-Local Storage API| Persistent shopping cart data in the browser.
-Google Fonts| DM Serif Display and Manrope typography.
-Shields.io| Technology badges in project documentation.
-
-🏗️ Project Structure
-
-The project follows a structured front-end architecture that separates website content, styling, functionality, and media assets.
+📁 Project Structure
 
 Creamy-Bliss/
 │
@@ -258,7 +119,7 @@ Creamy-Bliss/
 │   └── script.js
 │
 ├── images/
-│   └── 31 Product PNG Assets
+│   └── product images and visual assets
 │
 ├── videos/
 │   ├── hero_video.mp4
@@ -267,84 +128,58 @@ Creamy-Bliss/
 │
 └── README.md
 
-Main Files
-
-- "index.html" — Defines the main website structure, sections, navigation, and interface components.
-- "css/style.css" — Controls the visual identity, responsive layouts, animations, and interactive styling.
-- "js/script.js" — Manages the structured product catalog, dynamic product rendering, quick-view modal, shopping bag, and The Bliss Treat bundle experience.
-- "images/" — Contains the product images and visual assets.
-- "videos/" — Contains the video assets used in the hero, transition, and featured product sections.
-- "README.md" — Project documentation.
-
 🚀 Getting Started
 
-Follow these steps to run Creamy Bliss locally.
+Want to explore the project locally?
 
-1. Clone the Repository
+1. Clone the repository
 
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/amiraalsilwi/Creamy-Bliss.git
 
-2. Navigate to the Project Directory
+2. Open the project folder
 
 cd Creamy-Bliss
 
-3. Open the Project
+3. Run the website
 
-Open "index.html" directly in your browser.
+Open "index.html" in your browser.
 
-For a smoother local development experience, you can use the Live Server extension in Visual Studio Code.
+For the best local development experience, you can use the Live Server extension in Visual Studio Code.
 
-Requirements
+🌐 Live Demo
 
-- A modern web browser.
-- Internet connection for externally loaded Google Fonts.
-- All local image and video assets included in the project directory.
+<div align="center">Experience Creamy Bliss Online
 
-⚙️ Implementation Notes
+""Visit Website" (https://img.shields.io/badge/🍦_Visit_Creamy_Bliss-Live_Demo-8B4B2F?style=for-the-badge)" (https://amiraalsilwi.github.io/Creamy-Bliss/)
 
-- The product catalog is maintained as structured JavaScript data.
-- Product cards are generated dynamically from the product catalog.
-- Product categories and flavor themes are managed through reusable data structures.
-- The shopping bag uses "localStorage" to retain cart data across browser reloads.
-- Product quantities and cart totals are updated through JavaScript.
-- The promotional bundle applies its selection and complimentary gift rules through client-side logic.
-- Local image and video paths are used throughout the website.
-- The interface includes motion and interaction preferences for a more comfortable browsing experience.
+"Open the Live Website →" (https://amiraalsilwi.github.io/Creamy-Bliss/)
 
-Project Scope: Creamy Bliss is a front-end demonstration project. It does not currently include a server-side application, database, real payment processing, or production order-management system. The shopping bag and newsletter interface demonstrate front-end functionality.
+</div>🔮 Future Improvements
 
-🔮 Future Improvements
-
-Potential enhancements for future development include:
-
-- Backend integration and database management.
+- Backend integration and database connectivity.
 - Secure user authentication.
-- Real checkout and payment gateway integration.
-- Order processing and tracking.
-- Admin dashboard for product management.
-- Product search and advanced filtering.
-- Inventory management.
-- Real newsletter subscription integration.
-- Customer profiles and order history.
+- Real payment gateway integration.
+- Order management and customer dashboard.
+- Enhanced product filtering and search.
 
-👩‍💻 Credits
+📝 Implementation Notes
+
+Creamy Bliss is a front-end e-commerce demonstration.
+
+The shopping bag, product interactions, promotional experience, and newsletter interface are implemented on the client side. The project does not currently include a backend, database, real payment processing, or order fulfillment system.
+
+🤎 Credits
 
 Designed & Developed by Amira Alsilowi
 
-Front-End Development Project · 2026
+Turning creativity into interactive digital experiences.
 
-Created with creativity, attention to detail, and a passion for building engaging digital experiences.
+© 2026 Creamy Bliss. All rights reserved.
 
 ---
 
-<div align="center">Life Tastes Sweeter Here. 🍦
+<div align="center">Made with ♡ and a little extra chocolate.
 
-Creamy Bliss — A Little Moment of Happiness in Every Scoop.
-
-##Live Demo
-Explore Creamy Bliss
-[visit website](https://amiraalsilwi.github.io/Creamy-Bliss/)
-
-© 2026 Creamy Bliss. All rights reserved.
+Creamy Bliss — Life tastes sweeter here. 🍦
 
 </div>
