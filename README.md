@@ -151,38 +151,3 @@ Creamy-Bliss/
 │   └── featured_flavor.mp4
 │
 └── README.md
-
-🚀 Getting Started
-Want to explore the project locally?
- * Clone the repository
-   git clone [https://github.com/amiraalsilwi/Creamy-Bliss.git](https://github.com/amiraalsilwi/Creamy-Bliss.git)
-
- * Open the project folder
-   cd Creamy-Bliss
-
- * Run the website
-   Open index.html in your browser.
-> For the best local development experience, you can use the Live Server extension in Visual Studio Code.
-> 
-🌐 Live Demo
-<div align="center">
-Experience Creamy Bliss Online
-Open the Live Website →(https://amiraalsilwi.github.io/Creamy-Bliss/) 
-</div>
-🔮 Future Improvements
- * Backend integration and database connectivity.
- * Secure user authentication.
- * Real payment gateway integration.
- * Order management and customer dashboard.
- * Enhanced product filtering and search.
-📝 Implementation Notes
-Creamy Bliss is a front-end e-commerce demonstration.
-The shopping bag, product interactions, promotional experience, and newsletter interface are implemented on the client side. The project does not currently include a backend, database, real payment processing, or order fulfillment system.
-🤎 Credits
-Designed & Developed by Amira Alsilowi
-Turning creativity into interactive digital experiences.
-© 2026 Creamy Bliss. All rights reserved.
-<div align="center">
-Made with ♡ and a little extra chocolate.
-Creamy Bliss — Life tastes sweeter here. 🍦
-</div>
